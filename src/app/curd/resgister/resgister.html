@@ -1,0 +1,31 @@
+<p>resgister works!</p>
+<div class="registerContainer">
+    <div class="form_Component">
+        <div class="form_input">
+            <label for="name">Name</label><br/>
+            <input type="text" id="name" name="name" [(ngModel)]="name">
+        </div>
+        <div class="form_input">
+            <label for="email">Email</label><br/>
+            <input type="text" id="email" name="email" [(ngModel)]="email">
+        </div>
+         <div class="form_input">
+            <label for="contact">Contact</label><br/>
+            <input type="text" id="contact" name="contact" [(ngModel)]="contact">
+        </div>
+        <div class="form_input">
+            <label for="password">Password</label><br/>
+            <input type="text" id="password" name="password" [(ngModel)]="password">   
+        </div>
+        <div class="form_input">
+            <label for="confirmPassword">Confirm Password</label><br/>
+            <input type="text" id="confirmPassword" name="confirmPassword" [(ngModel)]="confirmPassword">
+        </div>
+        <br/>
+        <div class="form_input">
+            <button type="button" (click)="onSubmit()">Register</button>
+            <button type="button" (click)="handelReset()">Reset</button>
+            </div>
+
+    </div>
+</div>

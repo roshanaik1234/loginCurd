@@ -23,7 +23,7 @@
       <tr *ngFor="let todo of todos; let i = index">
         <td>{{ todo }}</td>
         <td>
-          <button (click)="deleteTodo(i)">Delete</button>
+          <button (click)="deleteTodo(i)" style="margin-right: 10px">Delete</button>
           <button (click)="editTodo(i)">Edit</button>
         </td>
       </tr>
